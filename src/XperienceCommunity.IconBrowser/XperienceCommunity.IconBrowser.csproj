@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <PackageId>XperienceCommunity.IconBrowser</PackageId>
+    <Description>An administration application for Xperience by Kentico that shows every admin (xp-) and widget (icon-) icon, filters them by name and copies a name with a click. It can also suggest icons for a description with AIRA.</Description>
+
+    <!-- With the ProjectName below, this is where Kentico's build targets embed the client script. -->
+    <AdminOrgName>xperiencecommunity</AdminOrgName>
+
+    <!-- node_modules is under Client: none of it belongs to the project. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);Client\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="Kentico.Xperience.Admin" Version="31.7.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AdminClientPath Include="Client\dist\**">
+      <ProjectName>icon-browser</ProjectName>
+    </AdminClientPath>
+    <EmbeddedResource Include="Icons\WidgetIconDescriptions.txt" LogicalName="XperienceCommunity.IconBrowser.WidgetIconDescriptions.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="XperienceCommunity.IconBrowser.Tests" />
+  </ItemGroup>
+
+  <!-- A package without the client script installs fine and then shows empty pages, so building one is an error. -->
+  <Target Name="CheckClientBuild" BeforeTargets="PrepareForBuild">
+    <ItemGroup>
+      <ClientScript Include="Client\dist\*.js" />
+    </ItemGroup>
+    <Error Condition="'@(ClientScript)' == ''" Text="The admin client has not been built. Run 'npm ci' and 'npm run build' in src/XperienceCommunity.IconBrowser/Client first." />
+  </Target>
+
+</Project>

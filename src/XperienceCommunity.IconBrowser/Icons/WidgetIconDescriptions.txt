@@ -1,0 +1,416 @@
+# What each widget icon looks like, one per line: name, a tab, the description.
+# Copied from Kentico.Xperience.ComponentIcons 1.0.0:
+# https://github.com/Kentico/xperience-by-kentico-component-icons
+#
+# MIT License
+#
+# Copyright (c) 2023 Kentico
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+icon-a-lowercase	Lowercase letter "a" in a simple font.
+icon-accordion	Three horizontal lines with a bordered rectangle above.
+icon-add-module	Puzzle piece with a plus sign circle badge.
+icon-android	Simplified robot figure with antennae and rounded limbs.
+icon-apple	Stylized apple with a leaf and a bite taken out
+icon-arrow-crooked-left	Left-pointing crooked arrow icon.
+icon-arrow-crooked-right	Right-pointing arrow with a crooked bend.
+icon-arrow-curved-left	Leftward curved arrow pointing back or undo direction.
+icon-arrow-curved-right	Curved right arrow pointing downward on right side.
+icon-arrow-double-left	Two left-pointing arrows side by side.
+icon-arrow-double-right	Two bold right-pointing arrows side by side.
+icon-arrow-down	Downward pointing solid arrow glyph.
+icon-arrow-down-circle	White downward arrow inside a dark circular background.
+icon-arrow-down-line	Downward arrow pointing to a horizontal line.
+icon-arrow-enter-square	Arrow pointing right into an open square frame.
+icon-arrow-leave-square	Square with right-pointing arrow exiting the frame.
+icon-arrow-left	Left-pointing solid arrow icon.
+icon-arrow-left-circle	Left-pointing arrow inside a filled circle.
+icon-arrow-left-rect	Left-pointing arrow inside a rectangular bracket.
+icon-arrow-right	Simple right-pointing arrow glyph in black.
+icon-arrow-right-circle	Right-pointing arrow inside a solid circle.
+icon-arrow-right-rect	Right-pointing arrow inside an open rectangle bracket.
+icon-arrow-right-top-square	Square frame with an arrow pointing up and right.
+icon-arrow-u-left	Left-pointing arrow with a U-shaped bend.
+icon-arrow-u-right	Right-pointing arrow with a U-shaped curve.
+icon-arrow-up	Upward-pointing solid arrow glyph
+icon-arrow-up-circle	Upward arrow inside a filled circle icon.
+icon-arrow-up-line	Upward arrow above a horizontal baseline line.
+icon-arrows	Four black arrows pointing outward in all directions.
+icon-arrows-crooked	Two horizontal arrows pointing in opposite directions with bends.
+icon-arrows-h	Double-headed horizontal arrow pointing left and right.
+icon-arrows-v	Vertical double-headed arrow pointing up and down.
+icon-b	Bold uppercase letter B glyph in dark gray color.
+icon-badge	Shield-shaped badge with a centered star glyph.
+icon-ban-sign	Circle with a diagonal slash through the center.
+icon-bell	Simple solid black bell silhouette icon.
+icon-bezier-scheme	Bezier curve with control points and handles icon.
+icon-bin	Trash bin with lid, simple solid silhouette.
+icon-book-opened	Open book with two visible pages icon.
+icon-box	Square box with a horizontal bar near the top.
+icon-box-cart	Hand truck carrying a rectangular box glyph.
+icon-boxes	Two overlapping squares with horizontal lines inside each.
+icon-braces	Curly braces or curly brackets symbol.
+icon-braces-octothorpe	Curly braces enclosing a hash symbol (#) icon.
+icon-brand-bing	Stylized lowercase "b" in white on black background.
+icon-brand-facebook	Lowercase "f" inside a dark square icon.
+icon-brand-google	Bold capital letter G in dark gray color.
+icon-brand-google-plus	White "G+" symbol inside a solid dark circle.
+icon-brand-instagram	Square camera outline with a circle and small square inside.
+icon-brand-linkedin	Lowercase "in" letters inside a rounded square.
+icon-brand-mstranslator	Two arrows connecting lowercase "a" and Japanese character "あ"
+icon-brand-open-id	White stylized letter "d" with a small arrow on dark background.
+icon-brand-pinterest	Circular icon with stylized "P" letter inside.
+icon-brand-sharepoint	Open book shape with letter "S" and connected nodes.
+icon-brand-twitter	White silhouette of a bird facing upwards on black square background.
+icon-brand-youtube	Play button inside a rounded rectangle shape.
+icon-breadcrumb	Two right arrows with three dots between them.
+icon-briefcase	Simple briefcase silhouette with handle and latch detail.
+icon-broom	Simplified broom with angled bristles and handle.
+icon-brush	Paintbrush angled with bristles on the lower right side.
+icon-brush-slashed	Paintbrush icon with a diagonal slash line.
+icon-bubble	Speech bubble icon with a pointed tail below center.
+icon-bubble-censored	Speech bubble containing symbols # and !
+icon-bubble-check	Speech bubble with a checkmark inside.
+icon-bubble-hide	Speech bubble with an eye and a slash through it.
+icon-bubble-o	Outline of a rectangular speech bubble with a pointed tail.
+icon-bubble-show	Speech bubble with an eye symbol inside.
+icon-bubble-times	Speech bubble with a white "X" inside.
+icon-bubbles	Two overlapping speech bubbles, one larger and one smaller.
+icon-bucket-shovel	Icon showing a bucket and a shovel side by side.
+icon-bug	Simple black bug insect silhouette with antennae and legs.
+icon-building	Simplified building silhouette with rows of windows and doors.
+icon-building-block	Three stacked square blocks forming an L shape.
+icon-bullseye	Concentric circles forming a simple bullseye target symbol.
+icon-c-sharp	Letter C followed by a sharp (#) symbol.
+icon-calendar	Simple calendar grid with two binder rings on top.
+icon-calendar-number	Calendar page with the number one in the center.
+icon-camera	Black camera silhouette with a circular lens and flash.
+icon-cancel	Bold black X mark icon.
+icon-caret-down	Solid black downward-pointing triangular arrow glyph.
+icon-caret-left	Solid left-pointing triangle caret icon.
+icon-caret-left-aligned-right	Left-pointing caret arrow glyph, centered vertically.
+icon-caret-right	Right-pointing solid triangle arrow icon.
+icon-caret-right-aligned-left	Right-pointing triangle aligned to the left side.
+icon-caret-right-down	Small right-angled triangle pointing down and to the right.
+icon-caret-up	Solid black upward-pointing triangle caret icon.
+icon-carousel	Three vertical rectangles of varying width, centered horizontally.
+icon-cb-check	Checkmark inside a dark square box icon.
+icon-cb-check-disabled	Square checkbox with a faint checkmark inside.
+icon-cb-check-minus	Square icon with a centered horizontal minus sign
+icon-cb-check-preview	Square checkbox with a checkmark inside
+icon-cb-check-sign	Small black check mark or tick symbol.
+icon-cb-uncheck	Empty square checkbox outline icon
+icon-chain	Two interlinked chain links forming a horizontal connection.
+icon-chain-slash	Broken chain link with diagonal slash line.
+icon-check	Black checkmark symbol on white background.
+icon-check-circle	Circle with a white checkmark inside
+icon-checklist	Checklist with one checked box and two empty boxes.
+icon-checklist2	Checklist with checkmark and two square boxes.
+icon-chevron-double-down	Two downward-pointing chevron arrows stacked vertically.
+icon-chevron-double-left	Double left-pointing chevron arrows icon.
+icon-chevron-double-right	Double right-pointing chevron arrows icon.
+icon-chevron-double-up	Two stacked upward-pointing chevron arrows.
+icon-chevron-down	Black downward-pointing chevron arrow glyph.
+icon-chevron-down-circle	Circle with downward-pointing chevron arrow inside.
+icon-chevron-down-line	Downward chevron arrow above a horizontal line.
+icon-chevron-down-square	Square button with downward-pointing chevron arrow.
+icon-chevron-left	Left-pointing angled chevron arrow glyph.
+icon-chevron-left-circle	Left-pointing chevron inside a solid circle.
+icon-chevron-left-line	Left-pointing chevron with vertical line on the left.
+icon-chevron-left-square	Left-pointing chevron inside a square border icon.
+icon-chevron-right	Right-pointing chevron arrow glyph icon.
+icon-chevron-right-circle	Right-pointing chevron arrow inside a solid circle.
+icon-chevron-right-line	Right-pointing chevron arrow next to vertical line.
+icon-chevron-right-square	Square icon with a right-pointing chevron arrow.
+icon-chevron-up	Upward-pointing chevron arrow icon
+icon-chevron-up-circle	Circle with upward-pointing chevron arrow inside.
+icon-chevron-up-line	Thin chevron pointing upward with a horizontal line above.
+icon-chevron-up-square	Square icon with upward-pointing chevron arrow glyph.
+icon-choice-multi-scheme	Branching diagram with one diamond and two connected squares.
+icon-choice-single-scheme	Connected solid square, diamond, and dashed square shapes.
+icon-choice-user-scheme	User silhouette with connected diamond and dotted square shapes.
+icon-chrome	Circular shape with three segmented sections around a central circle.
+icon-circle	Solid black filled circle glyph icon.
+icon-circle-empty	Simple thin outlined circle glyph in black.
+icon-circle-slashed	Circle with a diagonal slash through its center.
+icon-circle-square	White circle centered inside a solid black square.
+icon-clapperboard	Clapperboard with striped top and rectangular base glyph.
+icon-clipboard-checklist	Clipboard with a checklist and checkmark items icon
+icon-clipboard-list	Clipboard with a checklist of horizontal lines and squares.
+icon-clock	Simple clock face with hour and minute hands.
+icon-cloud	Solid dark cloud shape with rounded edges.
+icon-cogwheel	Simple black gear or cogwheel icon symbolizing settings.
+icon-cogwheel-square	Square icon with a central cogwheel gear symbol.
+icon-cogwheels	Two interlocking cogwheels, one larger and one smaller.
+icon-collapse	Four black corner brackets pointing inward forming a square.
+icon-collapse-scheme	Solid horizontal bar above a dashed rectangular outline.
+icon-compass	Circle with a four-point compass needle inside.
+icon-convert	Arrow pointing right between two vertical rectangles.
+icon-cookie	Round cookie with bite and chocolate chips.
+icon-crosshair-f	Crosshair symbol with central circle and four lines.
+icon-crosshair-o	Outlined crosshair with central plus sign.
+icon-cup	A cup with a handle on a small plate.
+icon-custom-element	Gear combined with a pencil tilted to the right.
+icon-database	Three horizontal stacked rectangles with small circles on left.
+icon-desktop	Desktop computer monitor with a stand base icon.
+icon-dialog-window	Minimalist window frame with three control buttons top right.
+icon-dialog-window-cogwheel	Window with a cogwheel gear symbol inside.
+icon-diamond	Solid black diamond shape centered on a white background.
+icon-doc	Blank document page with folded corner icon.
+icon-doc-arrows	Document with left and right arrows on either side.
+icon-doc-ban-sign	Document icon with a prohibition "no entry" sign.
+icon-doc-copy	Stacked documents with a folded corner on top.
+icon-doc-move	Document icon with a right-pointing arrow.
+icon-doc-o	Outline of a blank document with folded corner
+icon-doc-paste	Two overlapping documents, one with a folded corner.
+icon-doc-plus	Document outline with a plus sign inside center.
+icon-doc-torn	Document page with a torn bottom edge and lines.
+icon-doc-user	Document icon with a user profile silhouette.
+icon-dollar-sign	Single dollar sign symbol centered in square.
+icon-dots-vertical	Three vertical rows of black dots arranged in pairs.
+icon-down-dir	Small solid downward-pointing triangle arrow.
+icon-drawers	Two stacked horizontal drawers with downward arrows.
+icon-e-book	Open book with downward arrow on right page
+icon-earth	Circular globe with Africa and Europe continents visible.
+icon-edge	Lowercase letter "e" with a curved top stroke.
+icon-edit	Pencil tilted diagonally, representing writing or editing.
+icon-ekg-line	Zigzag line resembling an electrocardiogram (EKG) waveform.
+icon-ellipsis	Three horizontally aligned black dots representing an ellipsis.
+icon-engage-users	User silhouette with a circular arrow around it.
+icon-exclamation-triangle	Black triangle with centered exclamation mark icon.
+icon-expand	Four black corner brackets forming an open square.
+icon-eye	Simple eye shape with a circular pupil in center.
+icon-eye-slash	Eye symbol with a diagonal slash through it.
+icon-f	Bold uppercase letter "F" glyph in dark gray.
+icon-factory	Silhouette of a factory with three sawtooth roof peaks.
+icon-file	Document sheet with a folded top-right corner glyph.
+icon-file-pdf	Document file icon with "PDF" label.
+icon-filter-1	Funnel-shaped icon symbolizing filter function.
+icon-firefox	Stylized fox curled around a circular shape.
+icon-flag	Solid black flag on a short vertical pole.
+icon-folder	Simple black folder silhouette with a tab on top-left.
+icon-folder-belt	Folder with a horizontal belt and buckle icon.
+icon-folder-clock	Folder icon with a small clock overlay.
+icon-folder-o	Outline of a generic folder icon
+icon-folder-opened	Open folder with tab visible on the left side
+icon-form	Three horizontal bars with two smaller rectangles underneath.
+icon-funnel	Narrowing funnel shape with a wide top and thin stem.
+icon-gauge	Half-circle gauge with needle pointing to the right
+icon-gift	Simple gift box with a bow on top.
+icon-graduate-cap	Graduation cap with tassel viewed from above.
+icon-graph	Rising bar chart with four vertical bars on axes.
+icon-half-arrows-right-left	Two horizontal half arrows pointing right and left
+icon-hat-moustache	Hat above a curled handlebar mustache icon.
+icon-heart	Solid heart shape inside a circular outline.
+icon-heartshake	Heart shape formed by two shaking hands.
+icon-highlighter	Slanted marker pen nib with angled body.
+icon-home	Black house silhouette with a triangular roof icon.
+icon-i	Italic letter "I" glyph in serif font style.
+icon-i-circle	Lowercase letter "i" inside a solid circle.
+icon-id-card	ID card with a user silhouette and text lines.
+icon-id-cards	Stacked ID cards with person silhouette and text lines.
+icon-indent	Right-pointing arrow with stacked horizontal lines to the right.
+icon-integration-scheme	Horizontal line with four short vertical connectors spaced evenly
+icon-intercom	Chat bubble with a curved smile inside
+icon-internet-explorer	Lowercase letter "e" with an orbital ring around it.
+icon-invoice	Document with horizontal lines and a small square block.
+icon-kentico	Circular loading spinner with eight short bars radiating outward.
+icon-key	Simple black silhouette of a key with a round head.
+icon-l-article-map	Document text lines next to a folded map marker icon.
+icon-l-calendar-number-article	Calendar with number "1" and list lines.
+icon-l-cols-2	Two vertical parallel columns separated by a gap.
+icon-l-cols-20-60-20	Three vertical columns with wide center and narrow sides.
+icon-l-cols-20-80	Two vertical bars with the left bar thinner than right.
+icon-l-cols-25-50-25	Three vertical bars with the middle bar wider than sides.
+icon-l-cols-3	Three vertical aligned rectangular columns side by side
+icon-l-cols-30-70	Two vertical rectangles, left narrow and right wide.
+icon-l-cols-4	Four vertical black columns of equal width and spacing.
+icon-l-cols-70-30	Icon showing two vertical columns with uneven width ratio.
+icon-l-cols-80-20	Two vertical columns, left one wider than right.
+icon-l-forms-2	Stacked horizontal lines with one vertical column on right
+icon-l-grid-2-2	Four equally sized square blocks arranged in a 2x2 grid.
+icon-l-grid-3-2	Six black square grid cells arranged in 3 columns and 2 rows.
+icon-l-header-cols-2-footer	Two vertical columns between a top and bottom bar.
+icon-l-header-cols-3-footer	Three vertical columns between a top and bottom bar.
+icon-l-header-list-img	Grid of squares with a solid horizontal header bar above.
+icon-l-header-menu-text	Stacked horizontal lines with descending right alignment.
+icon-l-header-text	Left-aligned text lines icon with short bottom line.
+icon-l-img-2-cols-3	Three vertical bars with a small rectangle above the left bar.
+icon-l-img-3-cols-3	Icon showing one rectangle above three smaller rectangles in a row.
+icon-l-lightbox	Dashed square border surrounding a solid rectangle center.
+icon-l-list-article	Icon with horizontal lines representing a text list.
+icon-l-list-article-col	List with vertical rectangular column to the right
+icon-l-list-img-article	Two bulleted list items with accompanying horizontal lines.
+icon-l-list-title	Six horizontal black lines stacked vertically on white background
+icon-l-logotype-menu-col-footer	Three horizontal bars with a small square above them.
+icon-l-logotype-menu-h-col	Small square with a vertical line and dashed horizontal row above.
+icon-l-logotype-menu-v-col	Three horizontal lines next to a solid square block.
+icon-l-menu-cols-2	Icon with two vertical bars and three horizontal lines.
+icon-l-menu-cols-3	Icon showing three vertical bars with three small horizontal lines on the left.
+icon-l-menu-list	Three horizontal lines grouped with varying lengths, left aligned.
+icon-l-menu-list-img	Grid of squares with three horizontal lines on the left
+icon-l-menu-list-img-col	Spreadsheet table with three horizontal lines on the left.
+icon-l-menu-text	Icon showing six horizontal text lines in a column arrangement.
+icon-l-menu-text-col	Icon with left-aligned horizontal text lines and a vertical bar.
+icon-l-menu-text-col-bottom	Text lines aligned left above a solid rectangle.
+icon-l-rows-2	Two stacked horizontal rectangles separated by a thin gap.
+icon-l-rows-3	Three horizontal black bars stacked vertically.
+icon-l-rows-4	Four horizontal bars stacked evenly, representing rows.
+icon-l-text	Horizontal lines stacked with a longer bottom line on the left.
+icon-l-text-col	Icon with left-aligned horizontal text lines and a thick vertical bar.
+icon-laptop	Minimalist laptop with an open screen and keyboard.
+icon-layout	Icon showing three rectangular blocks arranged in a grid pattern.
+icon-layouts	Three rectangular blocks arranged in a grid layout.
+icon-life-belt	Circular life preserver with four segment dividers.
+icon-light-bulb	Simple light bulb silhouette with base details
+icon-lines-rectangle-o	Rectangle outline with six horizontal parallel lines inside.
+icon-linux	Black and white cartoon penguin sitting with flippers visible.
+icon-list	Three horizontal lines with square bullets on the left.
+icon-list-bullets	Three horizontal lines each preceded by a solid bullet point.
+icon-list-numbers	Numbered list with three horizontal lines icon
+icon-lock	Padlock symbol representing locked or secure status.
+icon-lock-unlocked	Open padlock with keyhole symbol.
+icon-loop	Curved loop shape resting on a horizontal base line.
+icon-magnifier	Magnifying glass with diagonal handle icon.
+icon-magnifier-minus	Magnifying glass with a minus sign inside.
+icon-magnifier-plus	Magnifying glass with a plus sign inside.
+icon-map	Folded map with three vertical panels icon.
+icon-map-marker	Location pin marker with hollow center
+icon-market	Small storefront with an awning and open window.
+icon-mask	Simple black masquerade mask silhouette icon.
+icon-media-player	Small rectangular device with screen and three control buttons.
+icon-menu	Three horizontal parallel lines stacked vertically.
+icon-merge	Three connected circles with one filled circle node.
+icon-message	Envelope symbol representing a message or email.
+icon-messages	Envelope symbol with layered message cards behind it.
+icon-microphone	Simple microphone symbol with a stand base.
+icon-minus	Horizontal minus sign or dash symbol.
+icon-minus-circle	Circle with a horizontal minus sign inside.
+icon-minus-square	Square icon with a horizontal minus sign inside
+icon-mobile	Smartphone with a screen and home button glyph.
+icon-modal-close	Black "X" shape for closing or canceling.
+icon-modal-maximize	Square outline representing a maximize or expand button.
+icon-modal-minimize	Horizontal minus sign centered in a square background.
+icon-modal-question	Black question mark symbol on a white background.
+icon-money-bill	Simple rectangular money bill with "1" in the center.
+icon-monitor	Outline of a desktop computer monitor with stand.
+icon-monitor-broken	Monitor screen with a jagged crack down the center.
+icon-monitor-smartphone	Icon showing a computer monitor next to a smartphone.
+icon-mug	Silhouette of a coffee mug with a handle.
+icon-newspaper	Folded newspaper with horizontal and vertical lines.
+icon-note	Double eighth musical note symbol in solid black.
+icon-notebook	Bookmark ribbon on a rectangular closed notebook icon.
+icon-octothorpe	Bold black octothorpe (hash) symbol on white background.
+icon-one	Bold numeral "1" glyph in black.
+icon-opera	Stylized letter "O" with curved crescent shapes on sides.
+icon-organisational-scheme	Hierarchical chart with one top node and three bottom nodes.
+icon-outdent	Left-pointing arrow with horizontal lines stacked right.
+icon-palette	Artist's palette with multiple paint color spots.
+icon-pants	Simple silhouette of a pair of pants or trousers.
+icon-paper-plane	Minimalist paper airplane silhouette pointing diagonally upward.
+icon-paperclip	Simple black paperclip outline icon angled diagonally.
+icon-paragraph	Icon showing four horizontal text lines of varying length.
+icon-paragraph-center	Centered horizontal lines stacked in four rows.
+icon-paragraph-short	Two short horizontal lines stacked vertically, aligned left.
+icon-parent-child-scheme	Two connected squares, one solid and one dotted outline.
+icon-parent-child-scheme-inverted	Solid square connected to a dotted outline square below.
+icon-parent-children-scheme-2	Diagram with one top square connected to two bottom squares
+icon-parent-children-scheme-3	Hierarchy chart with one parent and three children boxes.
+icon-pause	Two vertical parallel bars forming a pause symbol.
+icon-pc	Desktop computer monitor with a tower case icon.
+icon-pda	Small handheld device with three circular buttons below screen.
+icon-percent-sign	Black percent sign symbol with diagonal slash and two circles.
+icon-perfume	Small perfume bottle with a square cap icon.
+icon-permission-list	List with checkmark and two crosses icons
+icon-personalisation	Simple black silhouette of a person standing upright.
+icon-personalisation-variants	Three stylized human figures standing side by side.
+icon-picture	Small landscape image with a mountain and sun.
+icon-pictures	Stacked images with mountain and sun symbols.
+icon-piechart	Circular pie chart with three segmented slices.
+icon-piechart-lines	Pie chart above three horizontal lines representing data rows.
+icon-pin	Black pushpin or map pin silhouette icon.
+icon-pin-o	Outline of a pushpin or thumbtack icon.
+icon-placeholder	Square with an "X" crossing inside.
+icon-plus	Black plus sign centered on a white background.
+icon-plus-circle	Circle with a plus sign in the center.
+icon-plus-square	Square icon with a centered plus sign.
+icon-printer	Printer glyph with paper coming out from front slot.
+icon-process-scheme	Flowchart symbol with connecting nodes and branches.
+icon-project-scheme	Square connected to three smaller squares in hierarchy.
+icon-puzzle	Single dark puzzle piece with three connectors visible.
+icon-qr-code	Small black QR code pattern with three square markers.
+icon-question-circle	Circle with a centered question mark glyph.
+icon-rb-check	Simple bullseye or target with two concentric circles.
+icon-rb-check-sign	Solid dark circle centered on a white square background.
+icon-rb-uncheck	Empty circle outline, no fill or check mark.
+icon-recaptcha	Three curved arrows forming a partial circular loop.
+icon-rectangle-a	White letter "A" inside a solid dark rectangle.
+icon-rectangle-a-o	Outlined rectangle containing a capital letter "A" inside.
+icon-rectangle-o-h	Outlined horizontal rectangle glyph icon.
+icon-rectangle-o-v	Thin vertical rectangle outline centered on a white background.
+icon-rectangle-paragraph	Rectangle with four horizontal lines inside representing text.
+icon-restriction-list	Three crossed-out marks next to horizontal lines list
+icon-ribbon	Ribbon-shaped badge with a rectangle and pointed tail.
+icon-right-double-quotation-mark	Two bold right double quotation marks side by side.
+icon-rotate-double-right	Two curved arrows forming a clockwise rotation symbol.
+icon-rotate-left	Counterclockwise arrow forming a circular loop.
+icon-rotate-right	Clockwise circular arrow with a right-pointing head.
+icon-rss	Square icon with three curved signal waves and a dot.
+icon-s	Letter "S" with a horizontal line crossing through its middle.
+icon-safari	Circular compass with needle pointing northeast.
+icon-scheme-circles-triangle	Three dark circles connected by a triangular line.
+icon-scheme-connected-circles	Three interconnected solid circles forming a branching structure.
+icon-scheme-path-circles	Three connected circles with a checkmark at the end.
+icon-scheme-path-circles-flipped	Two connected circles on a curved path with a checkmark.
+icon-scissors	Black scissors icon with open blades.
+icon-separate	Three connected circles with one filled on the left side.
+icon-shoe-women	Silhouette of a women's high-heeled shoe.
+icon-shopping-cart	Minimalist black shopping cart with two wheels icon.
+icon-smartphone	Minimalist smartphone outline with a home button.
+icon-software-package	Box with a small disc or CD in front of it.
+icon-spinner	Circular arrow with a small gap, spinning motion indicator.
+icon-square	Solid black-filled square shape icon.
+icon-square-dashed	Small square shape with dashed outline border.
+icon-square-dashed-line	Solid square centered inside a dashed square border.
+icon-staging-scheme	Three connected squares in a diagonal ascending line.
+icon-star-empty	Outline of a five-point star shape.
+icon-star-full	Solid five-pointed star glyph in dark color.
+icon-star-semi	Half-filled five-pointed star outline icon.
+icon-subscript	Letter X with a small subscript number 2.
+icon-suggest	Speech bubble with a pencil inside.
+icon-superscript	Letter X with a superscript number 2.
+icon-t	Bold letter "T" centered on white background.
+icon-t-f	Letter T and F separated by diagonal slash.
+icon-t-shirt	Simplified solid black t-shirt silhouette icon.
+icon-tab	Folder with three small tabs on top right side.
+icon-tab-vertical	Vertical tab layout with three horizontal bars icon.
+icon-table	Grid of horizontal and vertical lines forming a table.
+icon-tablet	Tablet device outline with a home button below screen.
+icon-tag	Black price tag with a circular hole on top left.
+icon-tags	Stacked price or label tags with a hole on top.
+icon-times	Simple black "X" shape on transparent background.
+icon-times-circle	Circle containing a bold "X" cross symbol.
+icon-translate	Two squares with text characters and a right-pointing arrow between them.
+icon-tree-structure	Horizontal lines connected by vertical lines forming a branching hierarchy.
+icon-triangle-right	Solid right-pointing triangle arrow icon.
+icon-trophy	Classic trophy cup with handles on both sides.
+icon-truck	Simplified silhouette of a delivery truck facing right.
+icon-two-rectangles-h	Two horizontally stacked black rectangles on white background.
+icon-two-rectangles-stacked	Two vertically stacked rectangles icon.
+icon-two-rectangles-v	Two vertical rectangles side by side.
+icon-two-squares-line	Two filled squares separated by a diagonal line.
+icon-u	Letter "U" with an underline glyph.
+icon-user	Simple silhouette of a person’s head and shoulders.
+icon-user-checkbox	Person silhouette with a checkmark in a box.
+icon-user-frame	Silhouette of a person inside a rectangular frame.
+icon-users	Two abstract human figures side by side.
+icon-vb	Bold uppercase letters "VB" in simple sans-serif font.
+icon-watch	Wristwatch with a round face and clock hands.
+icon-windows	Four-pane window grid with a slight perspective tilt.
+icon-wizard-stick	Star-tipped magic wand icon.
+icon-x	Bold black "X" symbol on a white background.
+icon-xml-tag	Pair of angled brackets with a forward slash between them.

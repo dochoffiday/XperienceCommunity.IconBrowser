@@ -1,0 +1,35 @@
+<Project>
+
+  <!--
+    Shared by everything in this repository: the build settings of every project, and the package metadata of the ones
+    under src/.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>0.1.0</Version>
+    <Authors>AJ Hoffer</Authors>
+    <RepositoryUrl>https://github.com/dochoffiday/XperienceCommunity.IconBrowser</RepositoryUrl>
+    <IsPackageProject Condition="$(MSBuildProjectDirectory.StartsWith('$(MSBuildThisFileDirectory)src'))">true</IsPackageProject>
+  </PropertyGroup>
+
+  <!--
+    The package ships its XML docs (IntelliSense for consumers), the license and this repository's readme. Not every
+    public member needs a comment: only validate the ones that have one.
+  -->
+  <PropertyGroup Condition="'$(IsPackageProject)' == 'true'">
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <PackageProjectUrl>https://github.com/dochoffiday/XperienceCommunity.IconBrowser</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageTags>xperience;kentico;admin;icons;aira</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup Condition="'$(IsPackageProject)' == 'true'">
+    <None Include="$(MSBuildThisFileDirectory)README.md" Pack="true" PackagePath="\" Visible="false" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,28 @@
+# Editor settings for everything in this repository.
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+insert_final_newline = true
+
+[*.cs]
+indent_size = 4
+
+# Usings: System first, and file-scoped namespaces.
+dotnet_sort_system_directives_first = true
+csharp_style_namespace_declarations = file_scoped:suggestion
+
+# Allman braces, and every if, else, loop and using gets a block.
+csharp_new_line_before_open_brace = all
+csharp_new_line_before_else = true
+csharp_new_line_before_catch = true
+csharp_new_line_before_finally = true
+csharp_prefer_braces = true:suggestion
+csharp_style_prefer_simple_using_statement = false:suggestion
+
+[*.{csproj,props,json,yml,yaml}]
+indent_size = 2
+
+[*.{js,ts,tsx}]
+indent_size = 4

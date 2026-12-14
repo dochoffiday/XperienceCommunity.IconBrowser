@@ -1,0 +1,69 @@
+name: Publish NuGet package
+
+# Runs when a version tag is pushed (git tag v0.1.0, then git push origin v0.1.0): builds the admin client, tests,
+# packs at that version and pushes to nuget.org.
+#
+# One-time setup:
+#   - On nuget.org (your user name > Trusted Publishing), add a policy: repository owner dochoffiday, repository
+#     XperienceCommunity.IconBrowser, workflow file publish.yml (the file name only), no environment. Under the scopes
+#     pick "Push new packages and package versions" and give the glob pattern XperienceCommunity.IconBrowser*. The
+#     package doesn't exist yet, so there is nothing to select from the list.
+#   - In the repository, Settings > Secrets and variables > Actions: add the secret NUGET_USER, the nuget.org user name
+#     (not the e-mail address) that owns the policy.
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build the admin client
+        working-directory: src/XperienceCommunity.IconBrowser/Client
+        run: |
+          npm ci
+          npm run build
+
+      # The solution file needs the 9.0.200 SDK or newer; the projects target net8.0, which needs the 8.0 runtime.
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.x
+            9.x
+
+      - name: Extract version from tag
+        id: version
+        run: echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+
+      - name: Test
+        run: dotnet test XperienceCommunity.IconBrowser.slnx --configuration Release
+
+      - name: Pack
+        run: |
+          dotnet pack src/XperienceCommunity.IconBrowser/XperienceCommunity.IconBrowser.csproj \
+            --configuration Release \
+            -p:Version=${{ steps.version.outputs.version }} \
+            --output ./nupkgs
+
+      - name: NuGet login
+        uses: NuGet/login@v1
+        id: nuget-login
+        with:
+          user: ${{ secrets.NUGET_USER }}
+
+      - name: Push to NuGet.org
+        run: dotnet nuget push "./nupkgs/*.nupkg" --api-key ${{ steps.nuget-login.outputs.NUGET_API_KEY }} --source https://api.nuget.org/v3/index.json --skip-duplicate

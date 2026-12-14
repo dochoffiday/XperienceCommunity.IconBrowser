@@ -1,0 +1,42 @@
+name: CI
+
+# Builds the admin client, then builds and tests on every push to main and every pull request.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # The project embeds the built client, so this comes before any dotnet build.
+      - name: Build the admin client
+        working-directory: src/XperienceCommunity.IconBrowser/Client
+        run: |
+          npm ci
+          npm run build
+
+      # The solution file needs the 9.0.200 SDK or newer; the projects target net8.0, which needs the 8.0 runtime.
+      - name: Set up .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.x
+            9.x
+
+      - name: Test
+        run: dotnet test XperienceCommunity.IconBrowser.slnx --configuration Release

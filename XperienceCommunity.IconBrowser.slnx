@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/XperienceCommunity.IconBrowser/XperienceCommunity.IconBrowser.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/XperienceCommunity.IconBrowser.Tests/XperienceCommunity.IconBrowser.Tests.csproj" />
+  </Folder>
+</Solution>
